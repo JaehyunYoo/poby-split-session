@@ -1,6 +1,8 @@
 # Poby Split Session
 
-A Paseo plugin that opens any live agent session from another workspace directly inside a right or bottom split pane of your current workspace—without switching screens or leaving your active task.
+A [Paseo](https://paseo.sh) plugin that opens any live agent session from another workspace directly inside a right or bottom split pane of your current workspace—without switching screens or leaving your active task.
+
+![Poby Split Session preview](assets/screenshot.png)
 
 ## Features
 
@@ -30,7 +32,7 @@ paseo plugin add JaehyunYoo/poby-split-session
 ### Direct Git installation
 
 ```bash
-paseo plugin install github:JaehyunYoo/poby-split-session
+paseo plugin add git:JaehyunYoo/poby-split-session
 ```
 
 ### Local installation / development
