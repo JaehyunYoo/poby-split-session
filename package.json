@@ -1,0 +1,46 @@
+{
+  "name": "poby-split-session",
+  "version": "1.0.0",
+  "description": "Open a live agent session from another workspace directly in a right or bottom split pane of your current workspace.",
+  "license": "MIT",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "split",
+    "split-pane",
+    "workspace",
+    "cross-workspace",
+    "agent-chat"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaehyunYoo/poby-split-session.git"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "README.md",
+    "LICENSE",
+    "assets/",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.20.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "poby-split-session",
+  "name": "Poby Split Session",
+  "description": "Open a live agent session from another workspace directly in a right or bottom split pane of your current workspace.",
+  "icon": "assets/icon.png",
+  "media": ["assets/screenshot.png"],
+  "requirements": {
+    "paseo": ">=0.20.0"
+  }
+}
